@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم ثبت محصول</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: #3b82f6;">
+
+    <div class="appointment-box">
+
+        <h2>فرم ثبت محصول</h2>
+
+        <form action="#" method="post">
+
+            <input type="text" name="fullname" placeholder="نام و نام خانوادگی" required>
+
+            <input type="tel" name="phone" placeholder="شماره تماس" required>
+
+            <div class="tik">
+
+                <label>
+                    <input type="checkbox">
+                    مرا به خاطر بسپار
+                </label>
+
+                <label class="jens">
+                    <input type="radio" name="gender" value="female">
+                    مونث
+                </label>
+
+                <label class="jens">
+                    <input type="radio" name="gender" value="male">
+                    مذکر
+                </label>
+
+            </div>
+
+            <select name="service" required>
+                <option value="">انتخاب نوع خدمات</option>
+                <option value="">مراقبت پوستی</option>
+                <option value="">درمانی</option>
+                <option value="">سیستم ایمنی</option>
+            </select>
+
+            <input type="date" name="date" required>
+
+            <textarea name="description" rows="4"
+                placeholder="توضیحات (اختیاری)"></textarea>
+
+            <button type="submit">ثبت نوبت</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
